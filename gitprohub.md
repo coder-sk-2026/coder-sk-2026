@@ -1,6 +1,5 @@
 
-# GitProHub
-
+# GitProHub 
 protocol: GitProHub
 version: 1.0
 id: coder-sk-2026
